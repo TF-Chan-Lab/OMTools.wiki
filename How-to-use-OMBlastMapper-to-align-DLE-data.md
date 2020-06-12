@@ -1,0 +1,3 @@
+Introduction 
+------------
+At first, **OMBlast** mapper was designed for Irys data. With the release of the Saphyr platform by Bionano Genomics, the throughput, map length and label density have been increased. To make **OMBlast** better apply for Saphyr data, particularly for the DLE-1 data, we have updated the code of OMTools. You may download the latest version on the [release page](https://github.com/TF-Chan-Lab/OMTools/releases) or you may directly clone the source code from the [main page](https://github.com/TF-Chan-Lab/OMTools) to compile.
